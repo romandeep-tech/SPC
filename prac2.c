@@ -1,6 +1,15 @@
-#include <stdio.h>
+#include <stdio.h> 
+
 int main() 
-{
-           printf("Hello, World!\n"); 
-           return 0;
-}
+
+{ 
+
+  // Display a message on screen  
+
+  Printf(“Hello, C!”); 
+
+   
+
+  return 0; 
+
+} 
