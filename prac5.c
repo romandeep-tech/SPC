@@ -17,7 +17,7 @@ int main() {
     printf("Grade = %c\n", grade);  
 
     printf("Year = %d\n", YEAR);  
-
+ 
     {  
 
         // for scope(number is defined only for this block) 
